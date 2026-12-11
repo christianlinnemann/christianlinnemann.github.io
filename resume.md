@@ -2,6 +2,7 @@
 # Christian R. Linnemann
 
 **Fire Captain / Paramedic | Public Safety Leadership | Geographic Information Systems**
+[Download My Professional Resume (PDF)](Christian_Linnemann_Professional_Resume.pdf)
 
 ## Professional Summary
 
