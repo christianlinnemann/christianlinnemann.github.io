@@ -44,5 +44,10 @@ I would incorporate additional information, including weather conditions, evacua
 - Esri. [ArcGIS Dashboards](https://www.esri.com/en-us/arcgis/products/arcgis-dashboards/overview).
 
 ---
+## Interactive Dashboard
+
+In addition to the static map, I developed an interactive ArcGIS Dashboard that allows users to explore wildfire activity across the United States.
+
+[View the Interactive United States Wildfire Dashboard](https://www.arcgis.com/apps/dashboards/c44080cb24394150aec75c99a5788391)
 
 [Back to all projects](index.html)
